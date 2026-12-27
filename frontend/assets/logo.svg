@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="شعار يا واد يا شاطر يا لعيب">
+  <defs>
+    <linearGradient id="bg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#19457a"/>
+      <stop offset="100%" stop-color="#0d2647"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="16" y1="12" x2="50" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffd56b"/>
+      <stop offset="100%" stop-color="#f2a922"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bg)"/>
+  <rect x="3" y="3" width="58" height="58" rx="15" stroke="#ffffff" stroke-opacity="0.16" stroke-width="2"/>
+  <path d="M16 41.5c5.5-2.6 10.5-2.6 16 0 5.5-2.6 10.5-2.6 16 0V24.5c-5.5-2.6-10.5-2.6-16 0-5.5-2.6-10.5-2.6-16 0v17Z" fill="#ffffff" fill-opacity="0.95"/>
+  <path d="M32 24.5v17" stroke="#102f55" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M32 10l2.4 5.2 5.7.6-4.3 3.9 1.2 5.6L32 22.5l-5 2.8 1.2-5.6-4.3-3.9 5.7-.6L32 10Z" fill="url(#gold)"/>
+  <circle cx="23.5" cy="32.5" r="2.1" fill="#1b5899"/>
+  <circle cx="40.5" cy="32.5" r="2.1" fill="#f2a922"/>
+</svg>

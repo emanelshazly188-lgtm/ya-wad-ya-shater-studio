@@ -1,0 +1,14 @@
+{
+  "name": "ya-wad-ya-shater-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "يا واد يا شاطر يا لعيب — Arabic-first educational platform with classes, customizable notebooks, quizzes, video studio, guardian tracking, and optional AI adapters.",
+  "scripts": {
+    "start": "node backend/server.mjs",
+    "test": "node backend/test.mjs"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
